@@ -273,10 +273,15 @@ public class ObjectCompiler {
             FileWriter writer = new FileWriter(outputDirectory + "/" + fileName);
 
             //iterating through every byte of the object code in the provided list
-            for (String objectByte : objectCode) {
+            for (int current = 0; current<objectCode.size(); current++) {
 
                 //writing the current byte to the file
-                writer.write(objectByte + " ");
+                writer.write(objectCode.get(current) + " ");
+
+                //moving to a new line if there have been enough characters
+                if (current % 11 == 10) {
+                    writer.write("\n");
+                }
 
             } //end for each loop
 
