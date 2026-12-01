@@ -1,4 +1,4 @@
-#CS 230 Simple Compiler Project
+# CS 230 Simple Compiler Project
 Purpose of project - A compiler translates a program written in a high-level language into machine code or assembly language. An assembler translates assembly language into machine code.
 The program will be able to assemble code from a java statement and output the corresponding assembly code and the hexadecimal machine code.
 
